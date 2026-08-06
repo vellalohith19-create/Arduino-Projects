@@ -50,7 +50,7 @@ Add your Wokwi project link here.
 
 Example:
 
-https://wokwi.com/projects/your-project-id
+https://wokwi.com/projects/470610659551378433
 
 ---
 
