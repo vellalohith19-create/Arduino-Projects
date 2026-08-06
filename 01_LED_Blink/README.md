@@ -21,6 +21,15 @@ This Arduino project demonstrates the basic operation of blinking an LED. The LE
 
 ![Circuit Diagram](circuit.png)
 
+## Wokwi Simulation
+
+Add your Wokwi project link here.
+
+Example:
+
+https://wokwi.com/projects/467076077169716225
+
+---
 ## Working Principle
 
 The program configures digital pin D2 as an output. Inside the `loop()` function, the LED is turned ON for one second, then turned OFF for one second. This sequence repeats continuously.
