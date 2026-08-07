@@ -46,9 +46,6 @@ This Arduino project demonstrates how to control an LED using a push button. The
 
 ## Wokwi Simulation
 
-Add your Wokwi project link here.
-
-Example:
 
 https://wokwi.com/projects/470610659551378433
 
