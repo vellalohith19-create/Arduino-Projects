@@ -32,6 +32,14 @@ This Arduino project demonstrates how to control two LEDs using a push button. T
 
 ![Circuit Diagram](circuit.png)
 
+## Wokwi Simulation
+
+Add your Wokwi project link here.
+
+Example:
+
+https://wokwi.com/projects/467076077169716225
+
 ## Working Principle
 
 * When the push button is **pressed**, the Arduino reads a `LOW` signal because `INPUT_PULLUP` is enabled.
