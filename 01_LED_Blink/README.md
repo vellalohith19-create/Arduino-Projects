@@ -23,9 +23,6 @@ This Arduino project demonstrates the basic operation of blinking an LED. The LE
 
 ## Wokwi Simulation
 
-Add your Wokwi project link here.
-
-Example:
 
 https://wokwi.com/projects/467076077169716225
 
