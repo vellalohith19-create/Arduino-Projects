@@ -34,11 +34,7 @@ This Arduino project demonstrates how to control two LEDs using a push button. T
 
 ## Wokwi Simulation
 
-Add your Wokwi project link here.
-
-Example:
-
-https://wokwi.com/projects/467076077169716225
+ https://wokwi.com/projects/466791011285833729
 
 ## Working Principle
 
